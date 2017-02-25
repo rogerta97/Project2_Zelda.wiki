@@ -1,1 +1,1 @@
-CatPad Game                                           Project 2 - Design and Development of Videogames - UPC
+CatPad Game - Project 2 - Design and Development of Videogames - UPC
