@@ -1,3 +1,3 @@
 ##Main menu
 
-![](http://imgur.com/NoVGuLB)
+![](http://i.imgur.com/UVKo2RQ.png)
