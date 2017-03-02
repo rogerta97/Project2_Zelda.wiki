@@ -1,1 +1,40 @@
-Welcome to the Project2_Zelda wiki!
+## Zelda Legends
+(description and screenshot)
+
+### Index
+1. General Analysis
+2. Game Design Document (GDD)
+3. [UI Document](UI)
+4. Audio Bible
+5. Art Bible
+6. [Tech Document​](Tech Document​)
+7. QA Plan
+8. Production Plan
+
+***
+
+Developed by **CatPad** Games:
+
+Team Lead: Iban Mas
+* Github: https://github.com/Trodek
+* Twitter: https://twitter.com/TrodekGD
+
+Art: Ivan Papiol
+* Github: https://github.com/IVREI0T
+* Twitter: https://twitter.com/IVREI0T
+
+Code: Guillem Sunyer
+* Github: https://github.com/Guillemsc
+* Twitter: https://twitter.com/6uillem
+
+QA: Guillem Dominguez
+* Github: https://github.com/GuillemD
+* Twitter: https://twitter.com/guillemdrv
+
+Design: Sergi Pérez
+* Github:
+* Twitter: https://twitter.com/xXLoCoLoRoXx
+
+UI: Roger Tello
+* Github: https://github.com/rogerta97
+* Twitter: https://twitter.com/Teellons
