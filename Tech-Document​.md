@@ -1,7 +1,7 @@
 ## Code Style
 To ensure **consistency** and better **understanding of the code**, our project is going  to grow using the following code guidelines:
 ### Initialization
-**All variables** HAVE TO BE **initialized**, when possible, when they are defined, to **avoid crashes and unexpected behaviours** on release mode. Keep in mind that release optimizes everything and it's possible that it does not even care a non initialized variable. 
+**All variables** HAVE TO BE **initialized**, when possible, when they are defined, to **avoid crashes and unexpected behaviours** on release mode. Keep in mind that release optimizes everything and it's possible that it does not even care of a non initialized variable. 
 
 More info here: <http://softwareengineering.stackexchange.com/questions/223862/how-important-is-to-initialize-a-variable>.
 ```C++
