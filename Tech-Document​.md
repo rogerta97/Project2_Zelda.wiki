@@ -1,4 +1,3 @@
-##
 ## Code Style
 To ensure **consistency** and better **understanding of the code**, our project is going  to grow using the following code guidelines:
 ### Initialization
