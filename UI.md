@@ -4,10 +4,10 @@
 
 As game controller is a must in the game, Triforce icon will be used as a button selector and buttons will be displayed in the middle of the screen for giving them visibility, the title will be accompanied with a big Triforce icon. 
 
-* Start game: will take the player to the team selection screen. 
-* Options: when clicking there the player will be capable of adjusting settings as disable
-* Credits: all the team members will show with its team responsibility. 
-* Quit: will end the game execution. 
+**  **Start game:** will take the player to the team selection screen. 
+* **Options:** when clicking there the player will be capable of adjusting settings as disable
+* **Credits:** all the team members will show with its team responsibility. 
+* **Quit:** will end the game execution. 
 
 When clicking options the next screen will be displayed, in which you can able or disable them clicking the 'X' button: 
 
