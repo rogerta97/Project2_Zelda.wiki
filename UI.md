@@ -4,7 +4,7 @@
 
 As game controller is a must in the game, Triforce icon will be used as a button selector and buttons will be displayed in the middle of the screen for giving them visibility, the title will be accompanied with a big Triforce icon. 
 
-**  **Start game:** will take the player to the team selection screen. 
+* **Start game:** will take the player to the team selection screen. 
 * **Options:** when clicking there the player will be capable of adjusting settings as disable
 * **Credits:** all the team members will show with its team responsibility. 
 * **Quit:** will end the game execution. 
@@ -33,21 +33,21 @@ The game will keep the minimum of the elements constantly displayed in order of 
 
 ![](http://i.imgur.com/w7naviG.png)
 
-* Rupees: they will appear on the left-upper corner constantly, the player will need to keep track on how much money he/she has, moreover, it is a number constantly changed, that position will help the player to keep track of them with no disturbing the field of view. 
+* **Rupees:** they will appear on the left-upper corner constantly, the player will need to keep track on how much money he/she has, moreover, it is a number constantly changed, that position will help the player to keep track of them with no disturbing the field of view. 
 
 
-* Progress bar: it is the biggest object since it represents the main objective of the game, it has a centered position on the upper edge of the screen since it is the point more perceptible to the eye, from the princess to the left the bar will be blue, and will be red from the princess to the right, choosing those colors we avoid that the problem of persons who suffer of daltonism. 
+* **Progress bar:** it is the biggest object since it represents the main objective of the game, it has a centered position on the upper edge of the screen since it is the point more perceptible to the eye, from the princess to the left the bar will be blue, and will be red from the princess to the right, choosing those colors we avoid that the problem of persons who suffer of daltonism. 
 
  
-* Map & Stats: it is on the upper-right part of the scene, in this position the UI element is not so disturbing, the player will open the map using Y button that is on the upper part of the pad buttons. 
+* **Map & Stats:** it is on the upper-right part of the scene, in this position the UI element is not so disturbing, the player will open the map using Y button that is on the upper part of the pad buttons. 
 
 
-* Quests: they will appear on the bottom-right part of the screen, making them visible by the player and they are not representing the quest itself but, the abilities that those can give to the character, that is the most important part. 
+* **Quests:** they will appear on the bottom-right part of the screen, making them visible by the player and they are not representing the quest itself but, the abilities that those can give to the character, that is the most important part. 
 Abilities: the shape that the buttons have is because they are imitating the controller triggers, so this is the why of its position too, each ability is assigned to each trigger, in that way the player will be always capable to press each button at anytime without wasting any time. After using one ability the button will lose its color and the countdown will appear in the middle of it, at the same time the color will start appearing from bottom-up, when it has full color the counter will be 0 and the ability will be ready to be used again. 
 
 
 
-* Life: is displayed at the top of the character's head so the player will always keep in mind the life he/she has, in that way the player will choose between one tactic or another one. In battle, it is a stat constantly in change so player would not like to look away from the character while he/she is in battle, the reason why it's a bar is that heart is a too big unit to make a MOBA with, we can not display 50 hearts at the head of the player. 
+* **Life:** is displayed at the top of the character's head so the player will always keep in mind the life he/she has, in that way the player will choose between one tactic or another one. In battle, it is a stat constantly in change so player would not like to look away from the character while he/she is in battle, the reason why it's a bar is that heart is a too big unit to make a MOBA with, we can not display 50 hearts at the head of the player. 
 
 ## Stats screen
 
