@@ -7,7 +7,7 @@
 3. [UI Document](UI)
 4. Audio Bible
 5. Art Bible
-6. [Tech Document]Tech Document
+6. [Tech Document](Tech Document)
 7. QA Plan
 8. Production Plan
 
