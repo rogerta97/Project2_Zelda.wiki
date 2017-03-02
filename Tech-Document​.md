@@ -1,0 +1,110 @@
+##
+## Code Style
+To ensure **consistency** and better **understanding of the code**, our project is going  to grow using the following code guidelines:
+### Initialization
+**All variables** HAVE TO BE **initialized**, when possible, when they are defined, to **avoid crashes and unexpected behaviours** on release mode. Keep in mind that release optimizes everything and it's possible that it does not even care a non initialized variable. More info here: <http://softwareengineering.stackexchange.com/questions/223862/how-important-is-to-initialize-a-variable>.
+```C++
+char      c = 0;
+int       i = 0;
+uint      ui = 0;
+float     f = 0.0f;
+bool      b = false;
+char*     ch = nullptr;
+enum_type e = enum_type::null;
+Pointer*  p = nullptr;
+```
+**Its very important, please do it.**
+### Comments and code structure
+Since there is a lot of people looking at the same code, it's important to use to comments tool to make the life easier to everyone. Comments should be used to **explain pieces of code that are doing a defined task**, or in any part that could be **hard to understand**.
+It's also useful to **comment functions on the header** since VS shows this comment when putting the mouse over a function in any place of the code.
+```C++
+// This function is doing something
+void Function();
+```
+
+When coding, it's also mandatory to **use spacing**, for easy code readability and **avoid visual saturation**.
+
+**This is bad:**  
+```C++ 
+if (LookForTarget()) PathToTarget();
+if (base_path_index < base_path.size()) {
+iPoint map_pos = App->map->WorldToMap(GetPos().x, GetPos().y);
+if (map_pos.DistanceTo(base_path.at(base_path_index)) < 2)
+move_state = Move_FollowBasePath;
+}
+```
+**This is good:**  
+```C++ 
+if (LookForTarget())
+    PathToTarget();
+
+if (base_path_index < base_path.size()) 
+{
+    iPoint map_pos = App->map->WorldToMap(GetPos().x, GetPos().y);
+
+    if (map_pos.DistanceTo(base_path.at(base_path_index)) < 2)
+        move_state = Move_FollowBasePath;
+}
+```
+### Brackets
+Its obligated to place brackets down the function/loop/... to improve readability and easy indentation visualization to define code blocks. 
+```C++ 
+void GoodBrackets
+{
+   ...
+}
+```
+
+### Naming conventions
+Basic variables should be created using lowercase and **underscore between words**.
+```C++
+int good_name; 
+```
+The variable name should explain **in the minimum amount of words**, what is it's **function** or **what is it doing**. This is extrapolable to all code naming.
+### Enums
+Enum name and variables will also be named using lowercase and underscore between words.
+On every enum, it's mandatory to **create a null variable** that will reference nothing and will be used for initialization.
+```C++
+enum good_enum
+{
+    null,
+    variable1,
+    variable2,
+    variable3,
+} 
+``` 
+In the moment that in the code we need to use an enum variable, it must be done always **using namespace definition** to **avoid name collisions**.
+```C++
+good_enum::variable1;
+``` 
+### Defines 
+Defines have to be created using **caps** and **underscore between words**.
+```C++
+#define GOOD_DEFINE 
+``` 
+### Structs 
+Structs will also be named with **lowercase** and **underscore between words**.
+```C++
+struct good_struct;
+``` 
+### Classes
+Classes naming should be done using **uppercase for the first letter of each word**, and **no spacings**.
+```C++
+class GoodClass;
+```
+It's important not to use classes when we don't need any variable private or any type of inheritance.
+Also, name variables on structs and classes should be placed **at the same distance**.
+```C++
+class GoodClass
+{
+public:
+   int         var = 0;
+   list<Class> my_list;
+   float       fl = 0.0f
+}
+```
+### Functions
+Functions will be named as classes: **uppercase for the first letter of each word**, and **no spacings**.
+```C++
+void GoodFunction();
+```
