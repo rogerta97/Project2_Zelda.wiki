@@ -49,6 +49,12 @@ Abilities: the shape that the buttons have is because they are imitating the con
 
 * **Life:** is displayed at the top of the character's head so the player will always keep in mind the life he/she has, in that way the player will choose between one tactic or another one. In battle, it is a stat constantly in change so player would not like to look away from the character while he/she is in battle, the reason why it's a bar is that heart is a too big unit to make a MOBA with, we can not display 50 hearts at the head of the player. 
 
+## Minimap & Stats screen
+
+![](http://i.imgur.com/xrqeolN.png)
+
+This menu will appear while the player is pressing the Y button, when pressing, a big black rectangle will appear in the viewport of the player who pressed, this rectangle will contain another rectangle for showing the minimum and the stats of the player below, this rectangle be transparent for the player, in that way he/she can still see what is happening on the game, under the map the 3 main stats will appear: HP, kills and deaths.
+
 ## Stats screen
 
 ![](http://i.imgur.com/38IZjWi.png)
