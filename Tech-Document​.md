@@ -48,7 +48,7 @@ if (base_path_index < base_path.size())
 }
 ```
 ### Brackets
-Its obligated to place brackets down the function/loop/... to improve readability and easy indentation visualization to define code blocks. 
+It's obliged to place brackets down the function/loop/... to improve readability and easy indentation visualization to define code blocks. 
 ```C++ 
 void GoodBrackets
 {
