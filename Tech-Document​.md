@@ -16,7 +16,7 @@ Pointer*  p = nullptr;
 ```
 **Its very important, please do it.**
 ### Comments and code structure
-Since there is a lot of people looking at the same code, it's important to use to comments tool to make the life easier to everyone. Comments should be used to **explain pieces of code that are doing a defined task**, or in any part that could be **hard to understand**.
+Since there is a lot of people looking at the same code, it's important to use the comments tool to make the life easier to everyone. Comments should be used to **explain pieces of code that are doing a defined task**, or in any part that could be **hard to understand**.
 It's also useful to **comment functions on the header** since VS shows this comment when putting the mouse over a function in any place of the code.
 ```C++
 // This function is doing something
