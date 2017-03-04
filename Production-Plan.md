@@ -7,7 +7,7 @@ To manage that, we use the following tools.
 
 ## Gantt Chart
 
-![](https://drive.google.com/open?id=0BwG_YRbvUPFEd0hPbG5mRWJZeTg)
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/1a80d73c078d92481b02e2d41bdb8f9e.png)
 
 This Gantt chart represents the sprints and the tasks needed for each sprints.
 Each of the task required for the sprint will be distributed to the team members on the weekly meeting respecting their roles. If tasks are complex, they will be subdivided in parts and then distributed.
