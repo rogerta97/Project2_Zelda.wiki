@@ -9,7 +9,7 @@
 5. Art Bible
 6. [Tech Document​](Tech Document​)
 7. QA Plan
-8. Production Plan
+8. [Production Plan](Production Plan)
 
 ***
 
