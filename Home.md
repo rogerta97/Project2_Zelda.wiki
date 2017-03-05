@@ -8,7 +8,7 @@
 4. Audio Bible
 5. Art Bible
 6. [Tech Document​](Tech Document​)
-7. QA Plan
+7. [QA Plan](QA Plan)
 8. [Production Plan](Production Plan)
 
 ***
