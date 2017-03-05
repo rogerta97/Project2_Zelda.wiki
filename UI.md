@@ -25,7 +25,7 @@ That structure gives more freedom to the user since he/she will select not just 
 
 ![](http://i.imgur.com/UVKo2RQ.png)
 
-When selecting a character, 3 cards will appear containing a 8-bit version of each character and its name, the biggest one will be displayed in the middle an is the one that the player is selecting, the player will be able to swap cards using the arrows, when he is done pressing start will select the player definitely. 
+When selecting a character, 3 cards will appear containing a sprite of each character and its name, the biggest one will be displayed in the middle an is the one that the player is selecting, the player will be able to swap cards using the arrows, when he is done pressing start will select the player definitely. 
 
 ## HUD
 
