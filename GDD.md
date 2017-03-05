@@ -69,3 +69,5 @@ Finally, on the middle left and middle right of the screen, there are the skills
 
 ![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Mini Map.png)
 Once the player has pressed Y while in-game, this is the minimap that will show up. On the minimap, players can see their stats and the map. This menu is not completly opaque, so the player can still play while the map is open.
+
+**Map**
