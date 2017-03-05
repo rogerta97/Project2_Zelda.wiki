@@ -11,7 +11,7 @@ In Zelda Legends, the players will have to convince Zelda to join their side, in
 
 * How Zelda works: Once Zelda is rescued from the boss, an area around her will appear, once a player enters this area, Zelda will begin walking towards the main base of the player. If an enemy player enters area while Zelda is moving, Zelda will stop, until only players of the same team are in the area. The speed of Zelda’s movement is determined by the reputation of each team, the higher the reputation with Zelda, the faster she will run if your team is in the area. The reputation decays over time, so that the other team has an opportunity of winning even if their opponent has advantage.(Reputation bar image)
 
-* How to gain reputation: In order to gain reputation with Zelda, each team will have to complete quests that will be given to them. Both teams share the same active quests, this will help that both teams meet and fight each other. Killing enemy players will also reward reputation.
+* How to gain reputation: In order to gain reputation with Zelda, each team will have to complete quests that will be given to them. Both teams share the same active quests, this will help that both teams meet and fight each other. Killing enemy players while standing on the area of Zelda will also reward reputation. The team who kills the boss will receive a significant amount of reputation. There is also a mini-boss(Witch) who will boost the amount of reputation obtained from other sources.
 
 * Quests: Players start receiving quests after x min of starting the game, both teams will share the same objective. There will be different types of quests. Depending on the quest type, a different reward will be given to the player. Example: The quest objective is to catch 3 chickens, the team who completes first the quest will be rewarded with a bonus to its movement speed and their reputation with Zelda will increase. Upon completion each quest will also reward with a certain number of Rupees.
 
@@ -36,6 +36,8 @@ In Zelda Legends, the players will have to convince Zelda to join their side, in
 
 **Controls: **
 The game is designed to be played with controller. The 4 players should have one.
+
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Controller Scheme.png)
 
 RB: Skill 1/Basic Attack
 LB: Skill 2
