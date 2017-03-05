@@ -5,11 +5,11 @@ This allows the whole team to have clear ideas of the steps that are needed in e
 
 **This is the QA workflow (pre-production)**:
 
-![Pre-Production Workflow](http://imgur.com/a/pWXcv)
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/preproductionWorkflow.png)
 
 First of all, there is an specific list of the general deadlines overview to be conscious in every moment of what is missing.
 
-![List](http://imgur.com/a/kF6pP)
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/list.png)
 
 Then every task is ditributed between team members and it is labeled with the corresponding area of the game (art, code, design). The tasks already distributed go to the  “In Progress” list, so it is easier for everyone to know what the other team members are working on so there are no errors.
 When each feature is done, the responsible for the QA tests it and if the behaviour is the one that was expected, the task is already QA tested.
@@ -27,7 +27,7 @@ Doing this weekly, we will have control regularly over the state of the game and
 
 This will be the **workflow followed before each realease, including alpha and gold**:
 
-![QA workflow](http://imgur.com/a/u8Mw5)
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/QAWORKFLOW.png)
 
 Another perk of the weekly sprints is that we won't need specific stabilization phases.
 Only after development freeze, there will be the final stabilization phase where all the bugs are resolved.
