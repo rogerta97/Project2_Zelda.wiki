@@ -51,7 +51,7 @@ Abilities: the shape that the buttons have is because they are imitating the con
 
 ## Minimap & Stats screen
 
-![](http://i.imgur.com/xrqeolN.png)
+![](http://i.imgur.com/Wjzndvd.png)
 
 This menu will appear while the player is pressing the Y button, when pressing, a window (that will have some opacity in order for the players to see what is happening) will appear in the viewport of the player pressing the button, this window will contain the minimap with all its key places highlighted and the main core stats that the player will have to take care of: HP, damage, magic power and move speed. 
 
