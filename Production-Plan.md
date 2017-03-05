@@ -13,16 +13,16 @@ This Gantt chart represents the sprints and the tasks needed for each sprints.
 Each of the task required for the sprint will be distributed to the team members on the weekly meeting respecting their roles. If tasks are complex, they will be subdivided in parts and then distributed.
 
 Milestones:
-**February 21 - 0.1 2D Engine:** the engine we will use for the project is working and allow all needed features.
-**March 7 -  0.2 Prototype:** Allows to play with one player, have simple version of minions and towers, and the main menu.
-**March 14 - 0.3 UI Elements:** All menus are available and players can interact with them. Items and shop implementation too.
-**March 21 - 0.4 Horizontal Slice:** Zelda payload is available and minions and towers AI is finished.
-**March 28 - 0.5 Vertical Slice:** Quest system and boss implementation. First jungle camp available.
-**April 11 - 0.6 Quest:** All quest working and buff implemented correctly.
-**April 18 - 0.7 Diversity:** Navi and Ganon characters available to play.
-**April 25 - 0.8 Enemies Diversity:** All jungle camps and mini boss ready to play.
-**May 2  - 0.9 Alpha:** Major issues solved and gameplay iterations done.
-**May 16 - 1.0 Gold:** Game finished ready to deliver. 
+* **February 21 - 0.1 2D Engine:** the engine we will use for the project is working and allow all needed features.
+* **March 7 -  0.2 Prototype:** Allows to play with one player, have simple version of minions and towers, and the main menu.
+* **March 14 - 0.3 UI Elements:** All menus are available and players can interact with them. Items and shop implementation too.
+* **March 21 - 0.4 Horizontal Slice:** Zelda payload is available and minions and towers AI is finished.
+* **March 28 - 0.5 Vertical Slice:** Quest system and boss implementation. First jungle camp available.
+* **April 11 - 0.6 Quest:** All quest working and buff implemented correctly.
+* **April 18 - 0.7 Diversity:** Navi and Ganon characters available to play.
+* **April 25 - 0.8 Enemies Diversity:** All jungle camps and mini boss ready to play.
+* **May 2  - 0.9 Alpha:** Major issues solved and gameplay iterations done.
+* **May 16 - 1.0 Gold:** Game finished ready to deliver. 
 
 To organize the tasks and control the time used for each one, a [timetable](https://docs.google.com/spreadsheets/d/1415iJ3X0zQiJOuBb5OT79a1jlF7OXzLoNVdDczUZPpE/edit?usp=sharing) will be done during the project.
 
