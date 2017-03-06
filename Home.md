@@ -32,7 +32,7 @@ QA: Guillem Dominguez
 * Twitter: https://twitter.com/guillemdrv
 
 Design: Sergi Pérez
-* Github:
+* Github: https://github.com/sergipa
 * Twitter: https://twitter.com/xXLoCoLoRoXx
 
 UI: Roger Tello
