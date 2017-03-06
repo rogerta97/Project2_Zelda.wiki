@@ -5,7 +5,12 @@
 # Playable Characters
 ### Creating them by taking them directly from the original game: Link
 ### Creating them by taking just a few parts from the original game: Ganon
+
+![](http://i.imgur.com/NqBcdso.png)
+
 ### Creating them from scratch: Navi
+
+![](http://i.imgur.com/skb1ZLG.png)
 
 # Non Playable Characters
 
@@ -35,6 +40,10 @@ Since all the distinct elements of the game are included in the map within diffe
 
 _Note: In the original SNES, no more than 256 colors could be displayed at the same time (with exceptions), while in our game colors are used without restrictions. This could cause an immersion disconnection for the player if our game’s world was bigger, but it is not a real concern in a game with such a small map. Colors are needed to be used indistinctively as a tool for the player to **differentiate easily all the elements that are close together**._
 
+# UI graphics
+# Splash Art*
+
+*It will only be added if there's time to make it since its not an important part of the game.
 
 # Technical guidelines:
 
