@@ -1,11 +1,18 @@
 # Overall mood analysis
 
+The end goal with the art direction of our game is creating a 2D MOBA by using the most the original graphics of Legend of Zelda: A Link To The Past we can.
+
+
 ## References:
+![](http://i.imgur.com/NziaYNw.png)
+
 
 # Playable Characters
 ### Creating them by taking them directly from the original game: Link
 ### Creating them by taking just a few parts from the original game: Ganon
 
+
+*** Concept art and notes:**
 ![](http://i.imgur.com/NqBcdso.png)
 
 ### Creating them from scratch: Navi
@@ -41,6 +48,14 @@ Since all the distinct elements of the game are included in the map within diffe
 _Note: In the original SNES, no more than 256 colors could be displayed at the same time (with exceptions), while in our game colors are used without restrictions. This could cause an immersion disconnection for the player if our game’s world was bigger, but it is not a real concern in a game with such a small map. Colors are needed to be used indistinctively as a tool for the player to **differentiate easily all the elements that are close together**._
 
 # UI graphics
+# Camera
+
+Since we are using the original game's assets and we're dividing the screen in four viewports, we need to show enough elements for the player to know where they are and for them to be able to combat with other entities. After iterating a few times, we have found that the best camera for that purpose shows around 12 x 20 tiles per screen and varies depending on the screen resolution . This camera shows more or less a bit less elements than the original game's camera.
+
+[Here's an example on the camera in movement](https://twitter.com/CatPad_Games/status/838818047934795776)
+
+
+
 # Splash Art*
 
 *It will only be added if there's time to make it since its not an important part of the game.
