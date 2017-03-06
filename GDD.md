@@ -71,3 +71,12 @@ Finally, on the middle left and middle right of the screen, there are the skills
 Once the player has pressed Y while in-game, this is the minimap that will show up. On the minimap, players can see their stats and the map. This menu is not completly opaque, so the player can still play while the map is open.
 
 **Map**
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Map Scheme.png)
+
+Zelda Legends map has been designed to offer a fair experience for both teams. Its elements are:
+
+-Team Base/s: The team bases are where the players will spawn/respawn. In each base there's a shop and a castle. If the castle gets destroyed by the enemy team, the team who lost the castle loses the match.
+
+-Shop: Players can buy different items in their base shop. The shop offers a variety of items that increase each of the stats or a combination of them. Some items can be upgraded, each player can only have 3 items.
+
+-Towers: Each team has 2 towers. *Need to continue here*
