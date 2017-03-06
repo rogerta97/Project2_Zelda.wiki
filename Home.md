@@ -6,7 +6,7 @@
 2. Game Design Document (GDD)
 3. [UI Document](UI)
 4. Audio Bible
-5. Art Bible
+5. [Art Bible](Art Bible)
 6. [Tech Document​](Tech Document​)
 7. [QA Plan](QA Plan)
 8. [Production Plan](Production Plan)
