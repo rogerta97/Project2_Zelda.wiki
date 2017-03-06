@@ -3,7 +3,7 @@
 
 ### Index
 1. General Analysis
-2. Game Design Document (GDD)
+2. [Game Design Document (GDD)](GDD)
 3. [UI Document](UI)
 4. Audio Bible
 5. [Art Bible](Art Bible)
