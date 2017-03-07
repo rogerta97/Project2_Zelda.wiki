@@ -77,6 +77,13 @@ Zelda Legends map has been designed to offer a fair experience for both teams. I
 
 -Team Base/s: The team bases are where the players will spawn/respawn. In each base there's a shop and a castle. If the castle gets destroyed by the enemy team, the team who lost the castle loses the match.
 
+-Castle: The Castle will only be able to be destroyed when this two requirements are met: 
+1. Zelda has been freed from the boss
+2. All the allied towers have been destroyed.
+The Castle has HP, but it won´t receive full damage from player attacks, unless it is also been attacked by a minion. If no minions are attacking it, it will only receive 20% of the damage received.
+
 -Shop: Players can buy different items in their base shop. The shop offers a variety of items that increase each of the stats or a combination of them. Some items can be upgraded, each player can only have 3 items.
 
--Towers: Each team has 2 towers. *Need to continue here*
+-Towers: Each team has 2 towers. The towers purpose is to protect the base of each team from attacks. The towers have HP, just like players,minions and the castle, but towers will only receive 20% of the damage the players do, unless enemy minions are attacking it too. Towers will do high damage to players if they get close to its area of effect, but if possible, the tower will attack minions first.
+
+-Minions: Minions will start spawning in each team base after 30 seconds have passed since the match started, then they will spawn every 30 seconds. A group of 4 minions will spawn each time. Minions will follow the main lane path until they find an enemy player, an enemy minion, or an enemy tower. Once they have found one of the three, they will start attacking it. 
