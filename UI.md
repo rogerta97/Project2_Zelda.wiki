@@ -2,7 +2,7 @@
 
 In this diagram squared shapes stand for screens, rounded shapes are representing the buttons, if a screen conects a button means that the button is inside the screen.
 
-![](http://imgur.com/rT9iobc.png)
+![](http://imgur.com/WckQHD6.png)
 
 ##Main menu
 
