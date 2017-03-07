@@ -27,11 +27,11 @@ In Zelda Legends, the players will have to convince Zelda to join their side, in
 
 **Characters:** 
 
-* Link:
+* Link:pinxo,area,boomerang gnar,carga
 
-* Navi:
+* Navi:bola,heal,blink,hey listen
 
-* Ganon:
+* Ganon:pinxo largo,murcielago+aoe,escut diana(bolas ++ escut per hit),salt stun area
 
 **Controls: **
 The game is designed to be played with controller. The 4 players should have one.
