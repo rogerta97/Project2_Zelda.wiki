@@ -15,7 +15,7 @@ When clicking options the next screen will be displayed, in which you can able o
 
 ##Team selection
 
-![](http://imgur.com/mz7uQG7)
+![](http://imgur.com/mz7uQG7.png)
 
 The screen will be split into 4 viewports, 4 game controllers will be shown in the middle of the screen, giving them different colors will help the player to realize which is his/her controller without using numbers, the player will be able to move its controller using the joystick, once the player controller is inside some viewport controller the player will be able to move the viewport controller right or left using LB and RB, depending on which team he/she wants to go. 
 
@@ -51,7 +51,7 @@ Abilities: the shape that the buttons have is because they are imitating the con
 
 ## Minimap & Stats screen
 
-![](http://imgur.com/izRADIZ)
+![](http://i.imgur.com/izRADIZ.png)
 
 This menu will appear while the player is pressing the Y button, when pressing, a window (that will have some opacity in order for the players to see what is happening) will appear in the viewport of the player pressing the button, this window will contain the minimap with all its key places highlighted and the main core stats that the player will have to take care of: HP, damage, magic power and move speed. 
 
