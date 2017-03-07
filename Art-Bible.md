@@ -1,6 +1,12 @@
 # Overall mood analysis
 
-The end goal with the art direction of our game is creating a 2D MOBA by using the most the original graphics of Legend of Zelda: A Link To The Past we can.
+The end goal with the art direction of our game is creating a **2D MOBA** by using the most the original graphics of _Legend of Zelda: A Link To The Past_ we can. 
+We will be creating new assets to support what we could be lacking in original graphics, but never remaking something if we can find an original game equivalent that serves the purpose needed.
+
+The reason why original graphics have such a high priority is because we're targeting the game to both MOBA and Zelda fans. 
+* For the MOBA part, we're already creating the feeling needed by using the elements we've got in order to support our gameplay.
+* Nevertheless, conserving the feeling of a Legend of Zelda game is trickier, since we need to appeal to the retro feeling of the original game. This means that all animations and graphics should be replicated almost identically, and new animations and sprites will have to strictly follow the same rules that the original sprites have been built upon.
+Any animation or sprite that feels even a little different than how it would be in the original will automatically disconnect the player's retro feel and help in disengaging them from the game, so this should be followed strictly.
 
 
 ## References:
@@ -8,15 +14,63 @@ The end goal with the art direction of our game is creating a 2D MOBA by using t
 
 
 # Playable Characters
+
+## To consider:
+### Colors:
+
+The three main players we're intially adding to the game are all based on a **primary light color**, the three of them following a **triasic color palette** (Link is Green, Navi is Blue and Ganon is Red).
+
+![](https://s-media-cache-ak0.pinimg.com/originals/78/36/15/783615c70f06d524f60dc1ca6c2ad60b.jpg)
+
+This color combination makes for very varied, vibrant and attractive colors. We want our rooster to feel varied and make the player want to play all the characters, and an attractive color palette will make all the characters look nice together.
+
+If more playable characters are added, they should be following a similar color rule and **cannot be using the same color palette as an already existing character**.
+
+This rule is broken for the secondary color of the players. Each playable character is going to have a primary color palette for the first person that picks them, and will have a second set of colors if it is picked by the other team. This makes players be able to diferentiate an enemy from an ally.
+
+The three characters's secondary colors intially added to the rooster are going to be the opposite colors of each. This means that we'll have magenta for Link, yellow for Navi and cyan for Ganon.
+
+### Shapes:
+
+Since characters need something more than just colors to be easy to differentiate (because **colors are going to be repeated** eventually and because **color blind players** need to be able to play without disadvantages), each character needs to have a distinct shape to make them be very obviously different from the others. In the following sections there's examples for the shape approach taken for each intial character.
+
+### Directions:
+
+Another golden rule playable characters and all characters need to follow is that is has to be clear which direction they're facing in other for other players to be able to predict the enemy moves and dodge or attack them in consequence. It is what makes the player feel **control**.
+
+This will be achieved with distinct elements in each character that can be read for getting the direction of the sprite easily. Examples will be written below.
+
+### Animations:
+
+For the playable characters, the animations needed are:
+
+* Side walk
+* Front walk
+* Back walk
+* Base attack
+* Ability attack 1
+* Ability attack 2
+* Ultimate attack
+
 ### Creating them by taking them directly from the original game: Link
+
+The fastest way to add a player to the rooster is taking a game entity that has all the animations needed and prepare the spritesheet. This is a condition only covered by Link.
+
+![](http://i.imgur.com/XK0vH5h.png)
+
+Link's abilities are based on the original game's abilities, which means that link needs to feel agile, small and precise.
+The original game's approach to giving Link this feel is making his sprite look like every element of link is packed in a small package, and the elements that serve as a distinction to differentiate his sprite from others are his shield, his hat and his ears. These elements are also used to indicate direction.
+
+
+
 ### Creating them by taking just a few parts from the original game: Ganon
-
-
-*** Concept art and notes:**
+![](http://i.imgur.com/PPE0Hrc.png)
+* Concept art and notes:
 ![](http://i.imgur.com/NqBcdso.png)
 
 ### Creating them from scratch: Navi
-
+![](http://i.imgur.com/zVJTGa8.png)
+* Concept art:
 ![](http://i.imgur.com/skb1ZLG.png)
 
 # Non Playable Characters
