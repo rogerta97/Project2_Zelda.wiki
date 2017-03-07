@@ -37,7 +37,8 @@ Having a fun game is one of the most important things in the project. To ensure 
 The first QT (quality test) will be after the Horizontal Slice (0.4) where it will be possible for each player to choose a character with all the abilities. There will also be the minions and towers implemented. This will be our first important iteration because it will include three key features of a MOBA.
 The secont one will be done after version 0.7. This will include the quest and puzzle system and three playable characters. The quests are a big part of an adventure game like _Legend of Zelda_, so we need to make sure that those systems are fun.
 The final QT will be done after the alpha. This one will be the closest iteration to the final game and we need to make sure everything fits.
-Thw whole team will participate in the QT, and the QA responsible will produce a list of fun features and to-improve features that will hand the the responsible of each feature.
+
+The whole team will participate in the QT, and the QA responsible will produce a list of fun features and to-improve features that will hand the the responsible of each feature.
 
 
 
