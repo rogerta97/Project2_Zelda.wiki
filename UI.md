@@ -1,3 +1,9 @@
+##Flow diagram
+
+In this diagram squared shapes stand for screens, rounded shapes are representing the buttons, if a screen conects a button means that the button is inside the screen.
+
+![](http://imgur.com/rT9iobc.png)
+
 ##Main menu
 
 ![](http://i.imgur.com/NoVGuLB.png)
