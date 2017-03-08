@@ -2,7 +2,7 @@
 
 In this diagram squared shapes stand for screens, rounded shapes are representing the buttons, if a screen conects a button means that the button is inside the screen.
 
-![](http://imgur.com/WckQHD6.png)
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/New%20Getting%20Started%20with%20UML.png?raw=true)
 
 ##Main menu
 
