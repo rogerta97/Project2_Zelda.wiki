@@ -29,6 +29,8 @@ To organize the tasks and control the time used for each one, a [timetable](http
 ##Risk and Contingency list
 Here is a table with the possible risk we have and the contingecy method used to avoid it.
 
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/risk-contingency%20table.png?raw=true)
+
 ##Meetings Logs
 This section will contain the logs for each sprint meeting and milestone review.
 
