@@ -114,6 +114,7 @@ Zelda Legends map has been designed to offer a fair experience for both teams. I
 * **Castle:** The Castle will only be able to be destroyed when this two requirements are met: 
  * 1. Zelda has spawned.
  * 2. All the allied towers have been destroyed.
+
 The Castle has HP, but it won´t receive full damage from player attacks, unless it is also been attacked by a minion. If no minions are attacking it, it will only receive 50% of the damage received.
 
 * **Shop:** Players can buy different items in their base shop. The shop offers a variety of items that increase each of the stats or a combination of them. Some items can be upgraded, each player can only have 3 items.
