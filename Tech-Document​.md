@@ -111,5 +111,6 @@ void GoodFunction();
 ```
 
 ## UML
+Click on the image to be able to zoom.
 ![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Project%202%20UML.png?raw=true)
 [Back to Home](Home)
