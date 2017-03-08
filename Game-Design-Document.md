@@ -57,16 +57,19 @@ The game is designed to be played with controller. The 4 players should have one
 
 ![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Controller Scheme.png)
 
-RB: Skill 1/Basic Attack
-LB: Skill 2
-RT: Skill 3
-LT: Skill 4/Ultimate
+* RB: Skill 1/Basic Attack
+* LB: Skill 2
+* RT: Skill 3
+* LT: Skill 4/Ultimate
 The top buttons of the controller are used for the skills, this position allows the players to easily move and aim while using the skills, without the need of moving the fingers to another position.
 
-Left Joystick: The Left Joystick is used for the movement of the player.
-Right Joystick: The Right Joystick is used to aim.
-Y: Y opens the map, where the player can see his/her stats and the map.
-
+* Left Joystick: The Left Joystick is used for the movement of the player.
+* Right Joystick: The Right Joystick is used to aim.
+* Y: Y opens the map, where the player can see his/her stats and the map.
+* X: X button opens the shop if player is at the spawn area.
+* Pad (arrows): navigate arround menus.
+* A: A button select current option.
+* B: close last opened menu.
 
 
 **UI Design:**
