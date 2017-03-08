@@ -201,5 +201,6 @@ Our project is going the be developed through 10 main releases.
 ```
 - All Audio implemented.
 - All mechanics working.
+- All UI working
 - Bug free.
 ```
