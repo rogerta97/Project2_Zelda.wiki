@@ -31,18 +31,26 @@ In Zelda Legends, the players will have to convince Zelda to join their side, in
 Zelda Legends will have three playable characters when released. Each character have a basic attack and 3 abilities. Each character is focused to an specific role (DPS, Tank, Support):
 
 * **Link:** Link is the base character from the Legend of Zelda games. He is a DPS character and his abilities are based on The Legend of Zelda: a Link to the Past game:
- * **Basic Attack:** the basic attack consist in a frontal smash with the sword. 
- * **Sword Swing:** Link swings his sword arround him and damage all nearby enemies.
- * **Boomerang:** Link shoots his boomerang. If the boomerang hits an enemy between Link and the first half of the range, the enemy recives increased damage and get stuned for 1 second. If the boomerang hits after the half of the range, does reduced damage and slow a 50% the enemy. when the boomerang reaches max range, it returs following the same path and doing reduced damage to enemies that wasn't hit before. If Link catch the boomerang, the cooldown is reduced by 7 seconds.
- * **Charge:** While pressing the ability button, Link will increase the range of the charge. When released, Link will run to target location ignoring collisions and damaging all enemies he touches. At the end of the path, Link will do a Sword Swing with increased damage.
+ * **Basic Attack:** the basic attack consist in a frontal smash with the sword. Range is displayed as a rectange with attack width and range.
+ * **Sword Swing:** Link swings his sword arround him and damage all nearby enemies. The range is shown as a circle with Link as center.
+ * **Boomerang:** Link shoots his boomerang. If the boomerang hits an enemy between Link and the first half of the range, the enemy recives increased damage and get stuned for 1 second. If the boomerang hits after the half of the range, does reduced damage and slow a 50% the enemy. when the boomerang reaches max range, it returs following the same path and doing reduced damage to enemies that wasn't hit before. If Link catch the boomerang, the cooldown is reduced by 7 seconds. The range is displayed in 2 parts: the first half darker and the second one lighter both with boomerang width and half range height.
+ * **Charge:** While pressing the ability button, Link will increase the range of the charge. When released, Link will run to target location ignoring collisions and damaging all enemies he touches. At the end of the path, Link will do a Sword Swing with increased damage. The end position is displayed darker and the area of effect lighter.
 
-* **Navi:** Navi is a fairy that appears at The Legend of Zelda: Ocarina of Time. She is one of the most loved characters from The Legend of Zelda fans. 
- * **Basic Attack:** Navi shoots an enery ball in front of her that hits the first enemy hit.
- * **Watch Out!:** Navi heals allies arround her.
- * **Blink:** Navi uses her magic energy to teleport a small distance in front of her.
- * **Hey Listen!!:** Navi atracts all enemies attention. That disable enemy players view for 3 seconds. The disable consist in a Hey Listen text that deny their view.
+* **Navi:** Navi is a fairy that appears at The Legend of Zelda: Ocarina of Time. She is one of the most loved characters from The Legend of Zelda fans. Navi's role is Support.
+ * **Basic Attack:** Navi shoots an enery ball in front of her that hits the first enemy hit. Range is displayed as a rectangle with attack width form Navi to max range.
+ * **Watch Out!:** Navi heals allies arround her. Range is displayed as a circle with Navi as center.
+ * **Blink:** Navi uses her magic energy to teleport a small distance in front of her. The end position is marked with a square.
+ * **Hey Listen!!:** Navi atracts all enemies attention. That disable enemy players view for 3 seconds. The disable consist in a Hey Listen text that deny their view. The range is displayed as a circle with Navi as center.
 
-* Ganon:pinxo largo,murcielago+aoe,escut diana(bolas ++ escut per hit),salt stun area
+* **Ganon:** Ganon is the main antagonist in The Legend of Zelda. He is a Tank and his abilities are based on the fight versus him at The Legend of Zelda: a Link to the Past.
+ * **Basic Attack:** the basic attack consist in a frontal smash with the trident. Range is displayed as a rectange with attack width and range.
+ * **Bat:** Ganon shoot a bat to target direction. The bat damage the enemies it hit and leave a fire trail. Each fire last for 2 seconds and does damage each 0,75 seconds. Range is displayed as a rectange with attack width and range.
+ * **Flame Shield:** Ganon puts a shield to himself and summon 3 fire orbs that orbitate arround him. If one of the orbs hits an enemy, damage the enemy and the shield absorb increase. Don't need a range display
+ * **Evil Jump:** Ganaon jumps to a target position and stuns all enemies on the area. The end point and the are of effect are displayed. The end point darker than the area.
+
+**Abilities**
+All abilities have a cooldown time to avoid player to overuse them. This cooldown depends on the ability effect on the gameplay.
+To use abilities, players need to press the corresponding button as explained on controls part. When players press the corresponding button, the ability range apperas on hte screen to allow players to aim. Depending on the ability the range will be displayed differently. When players release the button, the character will perform the corresponding ability.
 
 **Controls: **
 The game is designed to be played with controller. The 4 players should have one.
