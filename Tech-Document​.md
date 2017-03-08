@@ -119,14 +119,14 @@ void GoodFunction();
 - Every version will have a branch, for example '2.0', '3.0'. 
 - Every code block referent to a new feature will be developed in a separate branch, for example 'turrets' branch. Once finished, the branch will be merged to the current development branch version.
 
-### Target Hardware
+## Target Hardware
 - Windows 7 or higher.
 - Able to run in low-specs machines. 
 ```
 Tests will be performed on an 2016 HP Laptop, Intel inside, 4gb Ram, no gaming graphics card, Win 10. 
 ```
 
-### Performance budget
+## Performance budget
 The game will be locked by default with Vsync at 60 fps, but without it, it must run in top of 100 fps on low-specs computers, 300-400 on mid-specs, and 800 > fps on high-specs. 
 
 Runtime ms acceptance:
