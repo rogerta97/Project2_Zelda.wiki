@@ -10,6 +10,10 @@ Furthermore, having _The Legend of Zelda_ as a referent, some players will try i
 
 ## Technical profile
 
+The SNES runed a 16-bit '5A22' CPU, believed to be produced by Ricoh, and a 16-bit PPU (Picture Processing Unit).
+It had 128 kilobytes of RAM and 64 kilobytes of VRAM.
+SNES could display 256 maximum colors in one screen with 32,768 colors available.
+The resolution was  512 pixels X 448 pixels and had a refresh rate of 60 Hz.
 
 ## History of the game
 
