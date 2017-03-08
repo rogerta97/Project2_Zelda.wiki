@@ -8,9 +8,10 @@ The reason why original graphics have such a high priority is because we're targ
 * Nevertheless, conserving the feeling of a Legend of Zelda game is trickier, since we need to appeal to the retro feeling of the original game. This means that all animations and graphics should be replicated almost identically, and new animations and sprites will have to strictly follow the same rules that the original sprites have been built upon.
 Any animation or sprite that feels even a little different than how it would be in the original will automatically disconnect the player's retro feel and help in disengaging them from the game, so this should be followed strictly.
 
+[Archive of all the sprites and art resources that will be taken from the original game](https://www.spriters-resource.com/snes/legendofzeldaalinktothepast/)
 
 ## References:
-![](http://i.imgur.com/NziaYNw.png)
+![](http://i.imgur.com/cwqTEs4.png)
 
 
 # Playable Characters
@@ -62,16 +63,29 @@ Link's abilities are based on the original game's abilities, which means that li
 The original game's approach to giving Link this feel is making his sprite look like every element of link is packed in a small package, and the elements that serve as a distinction to differentiate his sprite from others are his shield, his hat and his ears. These elements are also used to indicate direction.
 
 
-
 ### Creating them by taking just a few parts from the original game: Ganon
 ![](http://i.imgur.com/PPE0Hrc.png)
-* Concept art and notes:
+
+Another way of making new playable characters is taking a character already existing in the original game and making the animations that are missing. Those will be done using the original sprites as references and recicling as many parts of the sprite as it is humanly possible. The end goal is for it to look just as if it was original.
+
+Ganon's abilities are more tank-based, which make ganon look heavy and tough, but not as damaging as Link's.
+The original game's approach to giving Ganon this feel is making his sprite look bigger than most of the other character's sprites, as well as giving his design pointy elements (The shoulder pads and his weapon) and a round-square shape. The elements in his design used to indicate direction and when he's going to perform an action are his arms, his cape and his necklace.
+
+* Concept art and notes on how the new sprites will be done:
 ![](http://i.imgur.com/NqBcdso.png)
 
 ### Creating them from scratch: Navi
+
+Creating sprites from scratch is not encouraged since it takes years for artists to be able to emulate perfectly a style without tons of references, but can be done. To make our job easier, we have chosen a character that is very popular thorough the zelda series, with a hard to mistake shape and few details.
+
+Primary and secondary colours:
+
+
 ![](http://i.imgur.com/zVJTGa8.png)
 * Concept art:
 ![](http://i.imgur.com/skb1ZLG.png)
+
+In the concept art, we're trying to get the elements that could indicate direction (the central glow and the wings) in order to create understandable sprites. The body of Navi can be done by recycling glow particles on the original game, but the wings will have to be made from scratch and iterated as much as it is needed in order for them to look perfect.
 
 # Non Playable Characters
 
@@ -102,6 +116,12 @@ Since all the distinct elements of the game are included in the map within diffe
 _Note: In the original SNES, no more than 256 colors could be displayed at the same time (with exceptions), while in our game colors are used without restrictions. This could cause an immersion disconnection for the player if our game’s world was bigger, but it is not a real concern in a game with such a small map. Colors are needed to be used indistinctively as a tool for the player to **differentiate easily all the elements that are close together**._
 
 # UI graphics
+
+The UI will be done by using as many sprites from the original UI as possible.
+[Here's the UI spritesheet](https://www.spriters-resource.com/snes/legendofzeldaalinktothepast/sheet/82158/)
+
+The elements of the UI need to be able to be seen and understood in small viewports, so they should include little to no details and use primarily black, white and yellow.
+
 # Camera
 
 Since we are using the original game's assets and we're dividing the screen in four viewports, we need to show enough elements for the player to know where they are and for them to be able to combat with other entities. After iterating a few times, we have found that the best camera for that purpose shows around 12 x 20 tiles per screen and varies depending on the screen resolution . This camera shows more or less a bit less elements than the original game's camera.
@@ -113,6 +133,12 @@ Since we are using the original game's assets and we're dividing the screen in f
 # Splash Art*
 
 *It will only be added if there's time to make it since its not an important part of the game.
+
+The splash art will be done, if done, taking inspiration on MOBA's splash illustrations (dark and colorful epic looking illustrations of warriors that look war-ready) and in the most popular Zelda fanart, which is usually imagery of the same nature.
+
+Splash art concept art, without background
+
+![](http://i.imgur.com/8o4xNXd.png)
 
 # Technical guidelines:
 
@@ -148,5 +174,16 @@ The most important rule when dealing with all the game’s graphics is that they
 
 The reason why this is important is that the SNES could not show graphics that were not pixel perfect, and having non- pixel perfect graphics would break the illusion of the game being a Legend of Zelda: A Link Between Worlds.
 
+
+### Naming and organizing our assets:
+
+Spritesheets will be named **(TypeofSpritesheet)_Spritesheet**
+For example, Link's spritesheet should be named Link_Spritesheet, and the items spritesheet would be Items_Spritesheet.
+
+* Playable characters sheets: They will be organized in the same order for all the animations, since they all share the same number of abilities, and they will have double sprites for the secondary color.
+
+* The map spritesheet will be organized by tiles, and the tiles will be organized by the different areas the map contains.
+
+*
 
 [Back to Home](Home)
