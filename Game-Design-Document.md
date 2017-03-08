@@ -33,10 +33,14 @@ Zelda Legends will have three playable characters when released. Each character 
 * **Link:** Link is the base character from the Legend of Zelda games. He is a DPS character and his abilities are based on The Legend of Zelda: a Link to the Past game:
  * **Basic Attack:** the basic attack consist in a frontal smash with the sword. 
  * **Sword Swing:** Link swings his sword arround him and damage all nearby enemies.
- * **Boomerang:** Links shoots his boomerang. If the boomerang hits an enemy betwwen Link and the first half of the range, he recives increased damage and get stuned for 1 second. If the boomerang hits after the half of the range, does reduced damage and slow a 50% the enemy. when the boomerang reaches max range, it returs following the same path and doing reduced damage to enemies that wasn't hit before. If Link catch the boomerang, the cooldown is reduced by 7 seconds.
+ * **Boomerang:** Link shoots his boomerang. If the boomerang hits an enemy between Link and the first half of the range, the enemy recives increased damage and get stuned for 1 second. If the boomerang hits after the half of the range, does reduced damage and slow a 50% the enemy. when the boomerang reaches max range, it returs following the same path and doing reduced damage to enemies that wasn't hit before. If Link catch the boomerang, the cooldown is reduced by 7 seconds.
  * **Charge:** While pressing the ability button, Link will increase the range of the charge. When released, Link will run to target location ignoring collisions and damaging all enemies he touches. At the end of the path, Link will do a Sword Swing with increased damage.
 
-* Navi:bola,heal,blink,hey listen
+* **Navi:** Navi is a fairy that appears at The Legend of Zelda: Ocarina of Time. She is one of the most loved characters from The Legend of Zelda fans. 
+ * **Basic Attack:** Navi shoots an enery ball in front of her that hits the first enemy hit.
+ * **Watch Out!:** Navi heals allies arround her.
+ * **Blink:** Navi uses her magic energy to teleport a small distance in front of her.
+ * **Hey Listen!!:** Navi atracts all enemies attention. That disable enemy players view for 3 seconds. The disable consist in a Hey Listen text that deny their view.
 
 * Ganon:pinxo largo,murcielago+aoe,escut diana(bolas ++ escut per hit),salt stun area
 
