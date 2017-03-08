@@ -96,8 +96,14 @@ She is handled just as if she was a playable sprite. Since her appearence means 
 ![](http://i.imgur.com/x3fXC3f.png)
 
 # Enemies
-### Neutral camps
-### Boss(es)
+### Neutral camps and Bosses
+
+Neutral camps do not have any differentiation from the original enemies of the game. They are smaller and should look dangerous, but not too harmful by making them look smaller than the regular playable character.
+Minions are treated the same way.
+
+If it is a quest objective to kill certain minions, they will appear highlighted just like Zelda, but in red.
+
+Bosses will only be treated different in the sense that since they should be more powerful and hard to kill, they will always look bigger. Size is the indicator the game uses to tell you how powerful a unit is.
 
 # Items
 
@@ -109,7 +115,20 @@ Example:
 
 # Map
 
+The map (and its tiles) is organized in the following sections:
+
+* Spawn areas: With different tiles for each areas. This is not reflected in the first iteration of the map.
+* Right area: It's made by using the tiles found in the **Overworld**, or dark world. It has a darker, evil feel.
+* Transition area: The part in which areas intersect in the middle. New tiles will be created in order for this section to look better merged together if there's time for it, but it is not prioritary in order for both parts of the map to look as if they're merging together.
+* Left area: It's crafted with the tiles of the normal map of the game and the forest. It is the "light", or opposite version of the other side of the map.
+* Spawns: These do not look different without enemies on, but generate the walkable and non-walkable parts of the map.
+* Central lane: The lane in which the creeps will spawn and in which the destroyable buildings will be found. Most fights will occur there, so it's free from obstacles.
+
 ![](http://i.imgur.com/a368B8Q.png)
+
+First iteration of the map:
+
+![](http://i.imgur.com/6IUEF7h.png)
 
 
 # Color palette:
