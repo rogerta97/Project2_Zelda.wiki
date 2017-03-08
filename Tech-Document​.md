@@ -121,8 +121,18 @@ void GoodFunction();
 
 ### Target Hardware
 - Windows 7 or higher.
-- Able to run in low-specs machines.
+- Able to run in low-specs machines. 
+```
+Tests will be performed on an 2016 HP Laptop, Intel inside, 4gb Ram, no gaming graphics card, Win 10. 
+```
 
+### Performance budget
+The game will be locked by default with Vsync at 60 fps, but without it, it must run in top of 100 fps on low-specs computers, 300-400 on mid-specs, and 800> on high-specs. 
+
+Runtime ms:
+```
+- Map printing: 
+```
 ## UML
 Click on the image to see the UML.
 [![Alt Description](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Uml_Image.png?raw=true)](https://www.gliffy.com/go/publish/11852742)
