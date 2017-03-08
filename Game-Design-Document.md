@@ -130,4 +130,11 @@ The Castle has HP, but it won´t receive full damage from player attacks, unless
 **Items:**
 
 The shop will have 8 available items to buy. Three items that give one stat, the upgrade of these items and two hybrid items.
+
+* Sword: Gives power. Can be upgraded.
+* Shield: Increase HP. Can be upgraded.
+* Boots: Allows to move faster. Can be upgraded.
+* Triforce: Gives HP, power and SPD.
+* 
+
 [Back to Home](Home)
