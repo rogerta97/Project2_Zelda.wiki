@@ -12,7 +12,8 @@ In Zelda Legends, the players will have to convince Zelda to join their side, in
 
 * **How Zelda works:** Zelda will appear on the top of the map once 10 min have passed. An area will appear around her, once a player enters this area, Zelda will begin walking towards the main base of the player. If an enemy player enters area while Zelda is moving, Zelda will stop, until only players of the same team are in the area. Zelda moves at a consistent speed, no matter how many players of a team are on the area.
 
-* **Quests**: Players start receiving quests after 1 minute of starting the game. Both teams will share the same objective. There will be different types of quests. Depending on the quest type, a different reward will be given to the player. Example: The quest objective is to catch 3 chickens, the team who completes first the quest will be rewarded with a bonus to its movement speed. Upon completion each quest will also reward with a certain number of Rupees.
+* **Quests**: Players start receiving quests after 1 minute of starting the game. Both teams will share the same objective. There will be different 3 types of quests, each one will reward the first team that complete it with a permanent improvement to the quest related stat. Quest examples:
+ * **SPD(Speed):** Catch 3 chikens. 5 chickens will spawn in random walkable places of the map and start runing to random walkable points. The first team that catch 3 chikens will recieve a permanent speed increase (the improvements are reflected in the bottom right part of the UI).
 
 * **Rupees:** Rupees is the currency in the game. Each player will have an individual number of rupees. Rupees can be used to buy items in the shop, this items will increase the player stats. There are various ways to obtain them, the easiest way is to kill enemy minions. Killing monster camps will also reward the players with rupees. 
 
@@ -25,7 +26,7 @@ In Zelda Legends, the players will have to convince Zelda to join their side, in
 
 **Characters:** 
 
-* Link:pinxo,area,boomerang gnar,carga
+* Link: Link is the base character from the Legend of Zelda games. He pinxo,area,boomerang gnar,carga
 
 * Navi:bola,heal,blink,hey listen
 
