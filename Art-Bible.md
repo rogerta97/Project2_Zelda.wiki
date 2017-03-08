@@ -97,6 +97,12 @@ write later
 
 # Items
 
+The items will be taken directly from the game, but changing the color of the sprite in order for the purpose of such object to be more intuitive. For example, an object that increases your attack will be colored red, and one that increases your life will be colored the same color as your health bar (blue, for colorblind people)
+
+Example:
+
+![](http://i.imgur.com/GNmaS5i.png)
+
 # Map
 
 ![](http://i.imgur.com/a368B8Q.png)
@@ -122,12 +128,13 @@ The UI will be done by using as many sprites from the original UI as possible.
 
 The elements of the UI need to be able to be seen and understood in small viewports, so they should include little to no details and use primarily black, white and yellow.
 
+The UI's arragnement is featured in the [UI Document](UI).
+
 # Camera
 
 Since we are using the original game's assets and we're dividing the screen in four viewports, we need to show enough elements for the player to know where they are and for them to be able to combat with other entities. After iterating a few times, we have found that the best camera for that purpose shows around 12 x 20 tiles per screen and varies depending on the screen resolution . This camera shows more or less a bit less elements than the original game's camera.
 
 [Here's an example on the camera in movement](https://twitter.com/CatPad_Games/status/838818047934795776)
-
 
 
 # Splash Art*
@@ -184,6 +191,6 @@ For example, Link's spritesheet should be named Link_Spritesheet, and the items 
 
 * The map spritesheet will be organized by tiles, and the tiles will be organized by the different areas the map contains.
 
-*
+* The rest of the spritesheets will be organized by type of entity or object.
 
 [Back to Home](Home)
