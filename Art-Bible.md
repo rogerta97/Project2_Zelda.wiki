@@ -148,3 +148,5 @@ The most important rule when dealing with all the game’s graphics is that they
 
 The reason why this is important is that the SNES could not show graphics that were not pixel perfect, and having non- pixel perfect graphics would break the illusion of the game being a Legend of Zelda: A Link Between Worlds.
 
+
+[Back to Home](Home)
