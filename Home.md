@@ -8,7 +8,7 @@ While playing, different monsters form the original game will challenge players 
 1. [General Analysis](General Analysis)
 2. [Game Design Document (GDD)](GDD)
 3. [UI Document](UI)
-4. Audio Bible
+4. [Audio Bible] (Audio Bible)
 5. [Art Bible](Art Bible)
 6. [Tech Document​](Tech Document​)
 7. [QA Plan](QA Plan)
