@@ -129,7 +129,7 @@ Click on the image to see the UML.
 [Back to Home](Home)
 
 ## Version List
-Our project is going the be developed through 10 main releases. 
+Our project is going the be developed during 10 main releases. 
 - v0.1 - 2D Engine:
 ```
 - Viewports basic implementation.
@@ -169,6 +169,7 @@ Our project is going the be developed through 10 main releases.
 - Navi basic implementation.
 - Jungle camps basic implementation.
 - Zelda basic implementation.
+- Shop fully implemented.
 ```
 - v0.6 - Jungle
 ```
