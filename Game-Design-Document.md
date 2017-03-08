@@ -52,6 +52,11 @@ Zelda Legends will have three playable characters when released. Each character 
 All abilities have a cooldown time to avoid player to overuse them. This cooldown depends on the ability effect on the gameplay.
 To use abilities, players need to press the corresponding button as explained on controls part. When players press the corresponding button, the ability range apperas on hte screen to allow players to aim. Depending on the ability the range will be displayed differently. When players release the button, the character will perform the corresponding ability.
 
+All abilities damage/heal is calculated using this formula: BD+Power*x.
+ * BD: ability base damage.
+ * Power: player Power stat.
+ * x: multiplier to adjust power importance. Number between 0 and 2.
+
 **Controls:**
 The game is designed to be played with controller. The 4 players should have one.
 
@@ -83,7 +88,7 @@ As soon as the players start the game this will be the first screen they will se
 When the player with controller 1 presses Start Game, this menu will open.This menu is split into 4 different viewports, so that every player can recognize their screen. Here each player will be able to select their team by pressing either LB or RB.Once everyone has selected a team, the player with controller 1 will be able to start the character selection screen.
 
 ![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Character Selection.png)
-On the character selection screen, every player will be able to select a character. On this screen, players can look at character skills and stats before selecting it. To confirm a character, the players will just have to press start. Once everyone has confirmed their selection the game will start.
+On the character selection screen, every player will be able to select a character. On this screen, players can look at character skills and stats pressing Y before selecting it. To confirm a character, the players will just have to press start. Once everyone has confirmed their selection the game will start.
 
 ![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Ingame UI.png)
 This is how the UI looks like in the game. The UI has been designed so that it shows the neccesary information without obstructing the space needed to play, which is not much because the screen is split in 4.
@@ -103,17 +108,17 @@ Zelda Legends map has been designed to offer a fair experience for both teams. I
 
 -Team Base/s: The team bases are where the players will spawn/respawn. In each base there's a shop and a castle. If the castle gets destroyed by the enemy team, the team who lost the castle loses the match.
 
--Castle: The Castle will only be able to be destroyed when this two requirements are met: 
-1. Zelda has been freed from the boss
-2. All the allied towers have been destroyed.
-The Castle has HP, but it won´t receive full damage from player attacks, unless it is also been attacked by a minion. If no minions are attacking it, it will only receive 20% of the damage received.
+* **Castle:** The Castle will only be able to be destroyed when this two requirements are met: 
+ * 1. Zelda has spawend.
+ * 2. All the allied towers have been destroyed.
+The Castle has HP, but it won´t receive full damage from player attacks, unless it is also been attacked by a minion. If no minions are attacking it, it will only receive 50% of the damage received.
 
--Shop: Players can buy different items in their base shop. The shop offers a variety of items that increase each of the stats or a combination of them. Some items can be upgraded, each player can only have 3 items.
+* **Shop:** Players can buy different items in their base shop. The shop offers a variety of items that increase each of the stats or a combination of them. Some items can be upgraded, each player can only have 3 items.
 
--Towers: Each team has 2 towers. The towers purpose is to protect the base of each team from attacks. The towers have HP, just like players,minions and the castle, but towers will only receive 20% of the damage the players do, unless enemy minions are attacking it too. Towers will do high damage to players if they get close to its area of effect, but if possible, the tower will attack minions first.
+* **Towers:** Each team has 2 towers. The towers purpose is to protect the base of each team from attacks. The towers have HP, just like players,minions and the castle, but towers will only receive 50% of the damage the players do, unless enemy minions are attacking it too. Towers will do high damage to players if they get close to its area of effect, but if possible, the tower will attack minions first.
 
--Minions: Minions will start spawning in each team base after 10 seconds have passed since the match started, then they will spawn every 30 seconds. A group of 4 minions will spawn each time. Minions will follow the main lane path until they find an enemy player, an enemy minion, or an enemy tower. Once they have found one of the three, they will try to get as close as they need to attack their target. If they find the three at the same time the priority would be: 1.Minions 2.Tower 3.Players. Minions cancel the castle and towers damage reduction.
+* **Minions:** Minions will start spawning in each team base after 10 seconds have passed since the match started, then they will spawn every 30 seconds. A group of 4 minions will spawn each time. Minions will follow the main lane path until they find an enemy player, an enemy minion, or an enemy tower. Once they have found one of the three, they will try to get as close as they need to attack their target. If they find the three at the same time the priority would be: 1.Minions 2.Tower 3.Players. Minions cancel the castle and towers damage reduction.
 
--Enemy Camps: Enemy camps are scattered across the map. Each camp has a type of enemies, some of them are easier than others. Camps are used as quests objectives, but players can defeat all the enemys in a camp to obtain rupees. The enemies in the camps will respawn every 2 minutes if the enemies are dead.
+* **Enemy Camps:** Enemy camps are scattered across the map. Each camp has a type of enemies, some of them are easier than others. Camps are used as quests objectives, but players can defeat all the enemys in a camp to obtain rupees. The enemies in the camps will respawn every 2 minutes if the enemies are dead.
 
 [Back to Home](Home)
