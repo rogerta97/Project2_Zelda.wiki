@@ -110,5 +110,6 @@ Functions will be named as classes: **uppercase for the first letter of each wor
 void GoodFunction();
 ```
 
-
+## UML
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Project%202%20UML.png?raw=true)
 [Back to Home](Home)
