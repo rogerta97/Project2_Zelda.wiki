@@ -146,6 +146,16 @@ Here are all numeric tables for entities, abilities and items.
 
 ![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/entities%20stats.png?raw=true)
 
+Playable characters HP is set being Link the reference. Navi has less HP since she is a support character that have usefull abilities and fits with her. Ganon is a Tank. For that reason he has more HP but less offensive attacks.
+
+To balance Navi offesive abilities she starts with more power that the other characters.
+
+Camps have different HP depending on the point of the game they should take importance. For that reason, the guards have less hp that the others and the giant skelleton, that is intended for half game has more HP.
+
+Towers needs to be an obstacle in the players progress. For that, they have high HP value.
+
+A Player kill will reward 100 rupees to the killer. Camps and minions works the same way (the one that kills the entity recieve the rupees). On the other hand, Giant Skeleton and Towers give rupees to all the team.
+
 * Link abilities
 
 ![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/link%20attacks.png?raw=true)
