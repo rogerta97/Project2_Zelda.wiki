@@ -37,5 +37,14 @@ After this, Link will travel on a journey to save Hyrule, defeating Ganon and re
 
 ### Gameplay
 
+_Zelda II: The Adventure of Link_ changed the perspective to a side-scrolling one, but _A Link to the Past_ returns to an aerial one that reminds the original one.
+It also included new elements and innovations; new items and techniques (Master Sword, Hookshot) and improved ones.
+The control of the main character becomes more versatile than in previous games, as it can now walk in diagonals.
+
+_A Link to the Past_ is the first appearance of the existence of two parallel worlds between which player travels. he first, called the Light World, is the ordinary Hyrule where Link grew up with his uncle. The second is what was once the Sacred Realm, but became the Dark World when Ganon acquired the Triforce. The Dark World is a corrupted version of Hyrule.
+This would later become a major Zelda trademark.
+
+
+
 
 [Back to Home](Home)
