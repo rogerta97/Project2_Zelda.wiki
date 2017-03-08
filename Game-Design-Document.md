@@ -137,4 +137,29 @@ The shop will have 8 available items to buy. Three items that give one stat, the
 * Triforce: Gives HP, power and SPD.
 * Bomb: Gives a lot of Power but each time player attack have a 25% possibility to explode and damage the owner.
 
+**Tables:**
+
+Here are all numeric tables for entities, abilities and items.
+
+*Entities:
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/entities%20stats.png?raw=true)
+
+*Link abilities
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/link%20attacks.png?raw=true)
+
+*Navi abilities
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/navi%20attacks.png?raw=true)
+
+*Ganaon abilities
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/ganon%20attacks.png?raw=true)
+
+*Minions and Towers abilities
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/minions-tower%20attack.png?raw=true)
+
+*Camp enemies abilities
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/camps%20attacks.png?raw=true)
+
+*Items
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/items.png?raw=true)
+
 [Back to Home](Home)
