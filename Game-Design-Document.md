@@ -127,7 +127,7 @@ The Castle has HP, but it won´t receive full damage from player attacks, unless
  * **Giant Skeleton:** One giant skeleton that spins and throw bones to random directions for 3 seconds, then stops for 1 and starts again.
  * **Wizard Skeletons:** A group of 4 wizard skeletons that shoots magic bullets to the same target.
 
-** Items:**
+**Items:**
 
 The shop will have 8 available items to buy. Three items that give one stat, the upgrade of these items and two hybrid items.
 [Back to Home](Home)
