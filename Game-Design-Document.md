@@ -1,8 +1,9 @@
 **Game Pillars:**
-* Charismatic Characters
-* Replayable
-* Competitive
-* Frenetic Action
+
+* Charismatic Characters : each character feel unique to play and has a different playstyle.
+* Replayable : can be played lots of times without feeling bored.
+* Competitive : players plays two vs two and challenge themselves.
+* Frenetic Action : since game start, players fight and have relevant things to do.
 
 Zelda Legends is a MOBA style game set in the world of The Legend of Zelda: A link to the past.
 
