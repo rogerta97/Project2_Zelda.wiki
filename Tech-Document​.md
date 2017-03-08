@@ -125,5 +125,5 @@ void GoodFunction();
 
 ## UML
 Click on the image to be able to zoom.
-[![Alt Description](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Project%202%20UML.png?raw=true)](https://creately.com/diagram/izztbapm1/G9mwJzYsf64pooMWy16oyvjg%3D)
+[![Alt Description](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Uml_Image.png?raw=true)](https://www.gliffy.com/go/publish/11852742)
 [Back to Home](Home)
