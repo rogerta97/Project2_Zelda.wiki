@@ -27,10 +27,7 @@ Milestones:
 To organize the tasks and control the time used for each one, a [timetable](https://docs.google.com/spreadsheets/d/1415iJ3X0zQiJOuBb5OT79a1jlF7OXzLoNVdDczUZPpE/edit?usp=sharing) will be done during the project.
 
 ##Risk and Contingency list
-To avoid delay problems, each team member will pick the task that fits more with him. That helps them keep their motivation on the project and avoid delays. In case one that there is a task that no one likes, it will be assigned to the member that has less work for that sprint.
-
-Even that, delays can happen. To reduce the impact on the release date, as shown on the Gantt chart, the schedule is thought to have at least 2 weeks before the delivery. That allows some flexibility with the tasks delivery date.
-A delayed task, will be added to the next sprint. To help the task responsible to finish it, he will have less assigned tasks for that sprint.
+Here is a table with the possible risk we have and the contingecy method used to avoid it.
 
 ##Meetings Logs
 This section will contain the logs for each sprint meeting and milestone review.
