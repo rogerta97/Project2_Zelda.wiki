@@ -52,7 +52,7 @@ Zelda Legends will have three playable characters when released. Each character 
 All abilities have a cooldown time to avoid player to overuse them. This cooldown depends on the ability effect on the gameplay.
 To use abilities, players need to press the corresponding button as explained on controls part. When players press the corresponding button, the ability range apperas on hte screen to allow players to aim. Depending on the ability the range will be displayed differently. When players release the button, the character will perform the corresponding ability.
 
-**Controls: **
+**Controls:**
 The game is designed to be played with controller. The 4 players should have one.
 
 ![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Controller Scheme.png)
