@@ -124,6 +124,8 @@ The Castle has HP, but it won´t receive full damage from player attacks, unless
 * **Enemy Camps:** Enemy camps are scattered across the map. Each camp has a type of enemies, some of them are easier than others. Camps are used as quests objectives, but players can defeat all the enemys in a camp to obtain rupees. The enemies in the camps are neutral (don't attack players if they are not attacked first) and will respawn every 2 minutes if the enemies are dead.
  * **Poison Snakes:** This camp consist on 2 snakes that shoots poison to target player.
  * **Guards:** The enemies on that camp are 3 guards. They attack at meele range and follows their target for a small range.
- * **:**
+ * **Giant Skeleton:** One giant skeleton that spins and throw bones to random directions for 3 seconds, then stops for 1 and starts again.
+ * **Wizard Skeletons:** A group of 4 wizard skelletons that shoots magic bullets to the same target.
+
 
 [Back to Home](Home)
