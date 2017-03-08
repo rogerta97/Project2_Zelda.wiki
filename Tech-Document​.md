@@ -221,5 +221,7 @@ Our project is going the be developed during 10 main releases.
 ```
 ### Delivery Method
 The game will be delivered on on every milestone using a .zip, containing a folder with the executable, dlls and config.xml, and the remaining files will be placed in the data.zip within folders, organized in audio, textures, gui, etc...
+
 We are also using Appveyor for constant release drafts on github, for every commit.
+
 [Back to Home](Home)
