@@ -189,6 +189,7 @@ Our project is going the be developed through 10 main releases.
 - Ganon fully implemented.
 - Sounds implementation.
 ```
+### Development Freeze
 - v0.9 - Alpha
 ```
 - UI Polish.
