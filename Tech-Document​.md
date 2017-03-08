@@ -126,7 +126,6 @@ void GoodFunction();
 ## UML
 Click on the image to see the UML.
 [![Alt Description](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Uml_Image.png?raw=true)](https://www.gliffy.com/go/publish/11852742)
-[Back to Home](Home)
 
 ## Version List
 Our project is going the be developed during 10 main releases. 
@@ -205,3 +204,4 @@ Our project is going the be developed during 10 main releases.
 - All UI working
 - Bug free.
 ```
+[Back to Home](Home)
