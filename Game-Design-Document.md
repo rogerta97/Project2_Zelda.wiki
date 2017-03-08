@@ -14,16 +14,14 @@ In Zelda Legends, the players will have to convince Zelda to join their side, in
 
 * **Quests**: Players start receiving quests after 1 minute of starting the game. Both teams will share the same objective. There will be different types of quests. Depending on the quest type, a different reward will be given to the player. Example: The quest objective is to catch 3 chickens, the team who completes first the quest will be rewarded with a bonus to its movement speed. Upon completion each quest will also reward with a certain number of Rupees.
 
-* **Rupees:** Rupees is the currency in the game. Each player will have an individual number of rupees. Rupees can be used to buy items in the shop, this items will increase the player stats. There are various ways to obtain them, the easiest way is to kill enemy minions, completing quests or killing monster camps will also reward the players with rupees. 
+* **Rupees:** Rupees is the currency in the game. Each player will have an individual number of rupees. Rupees can be used to buy items in the shop, this items will increase the player stats. There are various ways to obtain them, the easiest way is to kill enemy minions. Killing monster camps will also reward the players with rupees. 
 
-* Stats: Each player will be able to choose between 3 different characters. The characters have been balanced so that they have advantages and disadvantages, all of them can win on their own, but they are better combined with one of the other 2 characters. Each character specializes in one of the 3 main stats:
+* **Stats:** Each player will be able to choose between 3 different characters. The characters have been balanced so that they have advantages and disadvantages, all of them can win on their own, but they are better combined with one of the other 2 characters. Each character has 3 different stats:
  * HP(Health Points): Each character will start with a different number of HP. Once a player’s HP reaches 0 the player will die.
 
- * AD(Attack Damage): Each character will start with a different number of AD. Attack Damage affects the damage of certains skills, usually the first ability, which is considered the basic attack.
+ * Power: Each character will start with a different number of power. Power affects the effect of skills.
 
- * AP(Ability Power): Each character will start with a different number of AP. Ability power affects the damage of certain skills, usually all the skills but the basic attack.
-
- * SPD(Speed): Each character will start with the same amount of SPD. Speed increases the movement speed of the character.
+ * SPD(Speed): Each character will start with the same amount of SPD. Speed increases the velocity of the character.
 
 **Characters:** 
 
