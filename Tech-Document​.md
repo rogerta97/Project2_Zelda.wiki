@@ -127,3 +127,78 @@ void GoodFunction();
 Click on the image to see the UML.
 [![Alt Description](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Uml_Image.png?raw=true)](https://www.gliffy.com/go/publish/11852742)
 [Back to Home](Home)
+
+## Version List
+Our project is going the be developed through 10 main releases. 
+- v0.1 - 2D Engine:
+```
+- Viewports basic implementation.
+- GamePad input detection at any point.
+- UI system polish.
+- Console implementation.
+- Physics implementation.
+- Animation control.
+- Collision control.
+```
+- v0.2 - Prototype
+```
+- Viewports polish.
+- Map design.
+- Players management.
+- Link implemented
+- Players UI basic implementation.
+- Minions basic implementation.
+```
+- v0.3 - UI Elements
+```
+- Initial menu implemented(starting game, player choosing).
+- Players UI polish.
+- Shop items basic implementation.
+```
+- v0.4 - Horizontal Slice
+```
+- Player picking fully implemented.
+- Player spawning.
+- Towers fully implemented.
+- Minions fully implemented.
+- Player is able to start and finish a game.
+```
+- v0.5 - Vertical Slice
+```
+- Quest system implemented.
+- Navi basic implementation.
+- Jungle camps basic implementation.
+- Zelda basic implementation.
+```
+- v0.6 - Jungle
+```
+- Navi fully implemented.
+- Quest randomization.
+- Jungle camps implementation.
+- Zelda basic implementation.
+```
+- v0.7 - Quests
+```
+- Quest fully implemented.
+- Jungle fully implementation.
+- Ganon basic implementation.
+- Zelda fully implemented.
+```
+- v0.8 - Ganon
+```
+- Ganon fully implemented.
+- Sounds implementation.
+```
+- v0.9 - Alpha
+```
+- UI Polish.
+- Players polish.
+- Gameplay balancing.
+- Bug detection.
+```
+- v1.0 - Gold
+```
+- All Audio implemented.
+- All mechanics working.
+- Bug free.
+```
