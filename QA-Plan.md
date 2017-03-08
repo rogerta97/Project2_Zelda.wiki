@@ -44,7 +44,7 @@ The whole team will participate in the QT, and the QA responsible will produce a
 ![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/QCWORKFLOW.png)
 
 
-
+[Back to Home](Home)
 
 
 
