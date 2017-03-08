@@ -124,6 +124,6 @@ void GoodFunction();
 - Able to run in low-specs machines.
 
 ## UML
-Click on the image to be able to zoom.
+Click on the image to see the UML.
 [![Alt Description](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Uml_Image.png?raw=true)](https://www.gliffy.com/go/publish/11852742)
 [Back to Home](Home)
