@@ -61,7 +61,9 @@ The game is designed to be played with controller. The 4 players should have one
 * LB: Skill 2
 * RT: Skill 3
 * LT: Skill 4/Ultimate
+
 The top buttons of the controller are used for the skills, this position allows the players to easily move and aim while using the skills, without the need of moving the fingers to another position.
+
 
 * Left Joystick: The Left Joystick is used for the movement of the player.
 * Right Joystick: The Right Joystick is used to aim.
