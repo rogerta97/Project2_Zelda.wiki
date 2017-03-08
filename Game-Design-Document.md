@@ -28,7 +28,13 @@ In Zelda Legends, the players will have to convince Zelda to join their side, in
 
 **Characters:** 
 
-* Link: Link is the base character from the Legend of Zelda games. He pinxo,area,boomerang gnar,carga
+Zelda Legends will have three playable characters when released. Each character have a basic attack and 3 abilities. Each character is focused to an specific role (DPS, Tank, Support):
+
+* **Link:** Link is the base character from the Legend of Zelda games. He is a DPS character and his abilities are based on The Legend of Zelda: a Link to the Past game:
+ * **Basic Attack:** the basic attack consist in a frontal smash with the sword. 
+ * **Sword Swing:** Link swings his sword arround him and damage all nearby enemies.
+ * **Boomerang:** Links shoots his boomerang. If the boomerang hits an enemy betwwen Link and the first half of the range, he recives increased damage and get stuned for 1 second. If the boomerang hits after the half of the range, does reduced damage and slow a 50% the enemy. when the boomerang reaches max range, it returs following the same path and doing reduced damage to enemies that wasn't hit before. If Link catch the boomerang, the cooldown is reduced by 7 seconds.
+ * **Charge:** While pressing the ability button, Link will increase the range of the charge. When released, Link will run to target location ignoring collisions and damaging all enemies he touches. At the end of the path, Link will do a Sword Swing with increased damage.
 
 * Navi:bola,heal,blink,hey listen
 
