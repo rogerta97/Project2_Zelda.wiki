@@ -41,7 +41,7 @@ The final QT will be done after the alpha. This one will be the closest iteratio
 The whole team will participate in the QT, and the QA responsible will produce a list of fun features and to-improve features that will hand the the responsible of each feature.
 
 
-
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/QCWORKFLOW.png)
 
 
 
