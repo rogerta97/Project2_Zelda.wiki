@@ -1,13 +1,13 @@
 
 ##Music
 
-The music of the original game has been composed by Koji Kondo, the music was a succes so Zelda A Link To The Past stablished the musical core of the entire saga. All the soundtrack has a duration of 44 minuts in total. For making our game we will use the music from the original game A Link To The Past, the tracks selected are:
+The music of the original game has been composed by Koji Kondo, the music was a success so Zelda A Link To The Past established the musical core of the entire saga. All the soundtrack has a duration of 44 minutes in total. For making our game we will use the music from the original game A Link To The Past, the tracks selected are:
 
 * **Title** for the main menu.
 * **Dark mountain** for the team selection.
 * **Guessing game home** for selecting the character. 
-* **Overworld** for the gametime before 10 minutes have passed.
-* **Princes rescue** for the gametime after 10 minutes have passed. 
+* **Overworld** for the game time before 10 minutes have passed.
+* **Princes rescue** for the game time after 10 minutes have passed. 
 * **Triforce chamber** after the game.
 
 Link to Music folder.
