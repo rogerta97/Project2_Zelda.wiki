@@ -7,7 +7,7 @@ To manage that, we use the following tools.
 
 ## Gantt Chart
 
-![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/1a80d73c078d92481b02e2d41bdb8f9e.png)
+[![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/1a80d73c078d92481b02e2d41bdb8f9e.png)]((https://docs.google.com/spreadsheets/d/1uRhU3WLJdZVbtEahyb149x39dL2__Z_Q3fgCEewKdTA/edit?usp=sharing))
 
 This Gantt chart represents the sprints and the tasks needed for each sprints.
 Each of the task required for the sprint will be distributed to the team members on the weekly meeting respecting their roles. If tasks are complex, they will be subdivided in parts and then distributed.
@@ -29,7 +29,7 @@ To organize the tasks and control the time used for each one, a [timetable](http
 ##Risk and Contingency list
 Here is a table with the possible risk we have and the contingecy method used to avoid it.
 
-[![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/risk-contingency%20table.png?raw=true)](https://docs.google.com/spreadsheets/d/1uRhU3WLJdZVbtEahyb149x39dL2__Z_Q3fgCEewKdTA/edit?usp=sharing)
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/risk-contingency%20table.png?raw=true)
 
 ##Meetings Logs
 This section will contain the logs for each sprint meeting and milestone review.
