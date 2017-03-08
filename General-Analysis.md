@@ -12,3 +12,5 @@ Zelda Legends is the mix of a MOBA ( Multiplayer Online Battle Arena ) and an Ac
 
 _The Legend of Zelda: A Link to the Past_ was the third installment of _The Legend of Zelda_ series and was developed and published by Nintendo for the Super Nintendo Entertainment System console (SNES) originally, but later on also for the Game Boy Advance.
 The first release was in November 1991 in Japan and the following year in North America (April 1992) and Europe (September 1992) .
+
+[Back to Home](Home)
