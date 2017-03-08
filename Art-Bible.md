@@ -89,7 +89,11 @@ In the concept art, we're trying to get the elements that could indicate directi
 
 # Non Playable Characters
 
-write later
+For now, there's only one playable character: Zelda
+
+She is handled just as if she was a playable sprite. Since her appearence means that the endgame is near and she's the most important element of the game to win, she will be different from other sprites by having a yellow outline. This color is both the iconic Legend of Zelda color for the most powerful elements of the games (the triforce and royalty) and a color that really stands out inside the game.
+
+![](http://i.imgur.com/x3fXC3f.png)
 
 # Enemies
 ### Neutral camps
