@@ -127,11 +127,16 @@ Tests will be performed on an 2016 HP Laptop, Intel inside, 4gb Ram, no gaming g
 ```
 
 ### Performance budget
-The game will be locked by default with Vsync at 60 fps, but without it, it must run in top of 100 fps on low-specs computers, 300-400 on mid-specs, and 800> on high-specs. 
+The game will be locked by default with Vsync at 60 fps, but without it, it must run in top of 100 fps on low-specs computers, 300-400 on mid-specs, and 800 > fps on high-specs. 
 
-Runtime ms:
+Runtime ms acceptance:
 ```
-- Map printing: 
+- Game starting and loading: 6000 ms, 
+- Map printing: 6 - 10 ms.
+- Entities logic and printing: 1 ms.
+- Spells logic and printing: 0.5 ms.
+- UI: 3 ms.
+- Audio: 1 ms
 ```
 ## UML
 Click on the image to see the UML.
