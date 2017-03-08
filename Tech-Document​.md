@@ -13,6 +13,10 @@ bool      b = false;
 char*     ch = nullptr;
 enum_type e = enum_type::null;
 Pointer*  p = nullptr;
+SDL_Rect  r = NULLRECT;
+SDL_Color co = NULLCOLOR;
+iPoint    ip = NULLPOINT;
+fPoint    fp = NULLPOINT;
 ```
 **Its very important, please do it.**
 ### Comments and code structure
