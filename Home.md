@@ -1,6 +1,6 @@
 ## Zelda Legends
 Zelda Legends is a local 2vs2 battle arena based on The Legend of Zelda: A Link to the Past.
-Players can choose between relevant characters of The Legend of Zelda saga and fight versus the other team to impress Zelda with your tactics.
+Players can choose between relevant characters of The Legend of Zelda saga and fight versus the other team to make Zelda join your side.
 
 While playing, different monsters form the original game will challenge players and reward them with rupees. Using the rupees players can buy items to improve themselfs. Also quest will challenge players to get improvements.
 
