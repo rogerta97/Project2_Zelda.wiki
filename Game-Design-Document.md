@@ -78,10 +78,13 @@ The top buttons of the controller are used for the skills, this position allows 
 
 ![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Main Menu.png)
 As soon as the players start the game this will be the first screen they will see. The menu is simple and fast to navigate, is designed to be navigated with a controller. From the main menu the player is able to begin playing, access the options, or just quit the game. There is also the possibility of accessing the credits.In the options menu the players will be able to customize sound settings.Before starting the game, this menu is controlled by the player with controller 1.
+
 ![](http://imgur.com/mz7uQG7.png)
 When the player with controller 1 presses Start Game, this menu will open.This menu is split into 4 different viewports, so that every player can recognize their screen. Here each player will be able to select their team by pressing either LB or RB.Once everyone has selected a team, the player with controller 1 will be able to start the character selection screen.
+
 ![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Character Selection.png)
 On the character selection screen, every player will be able to select a character. On this screen, players can look at character skills and stats before selecting it. To confirm a character, the players will just have to press start. Once everyone has confirmed their selection the game will start.
+
 ![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Ingame UI.png)
 This is how the UI looks like in the game. The UI has been designed so that it shows the neccesary information without obstructing the space needed to play, which is not much because the screen is split in 4.
 At the top left corner are the number of rupees the player owns.
