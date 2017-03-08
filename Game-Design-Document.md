@@ -135,6 +135,6 @@ The shop will have 8 available items to buy. Three items that give one stat, the
 * Shield: Increase HP. Can be upgraded.
 * Boots: Allows to move faster. Can be upgraded.
 * Triforce: Gives HP, power and SPD.
-* 
+* Bomb: Gives a lot of Power but each time player attack have a 25% possibility to explode and damage the owner.
 
 [Back to Home](Home)
