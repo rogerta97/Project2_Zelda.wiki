@@ -48,6 +48,8 @@ Zelda Legends will have three playable characters when released. Each character 
  * **Flame Shield:** Ganon puts a shield to himself and summon 3 fire orbs that orbitate arround him. If one of the orbs hits an enemy, damage the enemy and the shield absorb increase. Don't need a range display
  * **Evil Jump:** Ganaon jumps to a target position and stuns all enemies on the area. The end point and the are of effect are displayed. The end point darker than the area.
 
+All characters have the base sprite and a recolor. If both teams select the same character, team one will use base sprites and team 2 the recolored version. Base sprites otherwise.
+
 **Abilities**
 All abilities have a cooldown time to avoid player to overuse them. This cooldown depends on the ability effect on the gameplay.
 To use abilities, players need to press the corresponding button as explained on controls part. When players press the corresponding button, the ability range apperas on hte screen to allow players to aim. Depending on the ability the range will be displayed differently. When players release the button, the character will perform the corresponding ability.
