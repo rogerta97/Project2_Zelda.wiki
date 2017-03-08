@@ -7,10 +7,10 @@ The music of the original game has been composed by Koji Kondo, the music was a 
 * **Dark mountain** for the team selection.
 * **Guessing game home** for selecting the character. 
 * **Overworld** for the game time before 10 minutes have passed.
-* **Princes rescue** for the game time after 10 minutes have passed. 
+* **Princes zelda rescue** for the game time after 10 minutes have passed. 
 * **Triforce chamber** after the game.
 
-Link to Music folder.
+Link to Music folder:
 https://github.com/rogerta97/Project2_Zelda/tree/master/Game/Audio/Music
 
 ##Sound Effects
