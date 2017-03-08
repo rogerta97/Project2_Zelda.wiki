@@ -66,3 +66,6 @@ This menu will appear while the player is pressing the Y button, when pressing, 
 ![](http://i.imgur.com/38IZjWi.png)
 
 This will be the last screen showed to the player, so all data from each player will be gathered during game time and will appear at this moment in order to help the player know how he/she played, a classification will be also done. All kills, deaths, minions (referring to minions that the player has killed), and towers (referring to towers that each player has killed) will be numbered since they are quantifiable measures, on the other hand, items will be imaged because the human brain remembers shapes easily, it would be hard to relate each name with each item!
+
+
+[Back to Home](Home)
