@@ -113,6 +113,15 @@ Functions will be named as classes: **uppercase for the first letter of each wor
 ```C++
 void GoodFunction();
 ```
+### Branching Policy
+- 'master' branch will only be used to merge finished versions from 'development' branch, already tested by QA.
+- Every version will be pushed in 'development' branch at the deadline.
+- Every version will have a branch, for example '2.0', '3.0'. 
+- Every code block referent to a new feature will be developed in a separate branch, for example 'turrets' branch. Once finished, the branch will be merged to the current development branch version.
+
+### Target Hardware
+- Windows 7 or higher.
+- Able to run in low-specs machines.
 
 ## UML
 Click on the image to be able to zoom.
