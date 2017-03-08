@@ -89,3 +89,4 @@ The Castle has HP, but it won´t receive full damage from player attacks, unless
 
 -Enemy Camps: Enemy camps are scattered across the map. Each camp has a type of enemies, some of them are easier than others. Camps are used as quests objectives, but players can defeat all the enemys in a camp to obtain rupees. The enemies in the camps will respawn every 2 minutes if the enemies are dead.
 
+[Back to Home](Home)
