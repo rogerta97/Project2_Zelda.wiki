@@ -49,7 +49,6 @@ February 28 Meeting:
 ##Sprint Reviews
 
 * [0.1 2D Engine](https://docs.google.com/presentation/d/1Pkfs3qsqCeFUmmcLMwnzSzaKuvszPiuOKZcQ_bCUvCA/edit?usp=sharing)
-
 * [0.2 Prototype](https://docs.google.com/presentation/d/1DYSL4vRqLlgafyfwACymSx5iNxYbYTBK0K3MhUru5FQ/edit?usp=sharing)
 
 
