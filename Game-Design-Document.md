@@ -63,7 +63,7 @@ All abilities damage/heal is calculated using this formula: BD+Power*x.
 **Controls:**
 The game is designed to be played with controller. The 4 players should have one.
 
-![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Controller Scheme.png)
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Controller%20Scheme.png?raw=true)
 
 * RB: Skill 1/Basic Attack
 * LB: Skill 2
@@ -84,16 +84,16 @@ The top buttons of the controller are used for the skills, this position allows 
 
 **UI Design:**
 
-![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Main Menu.png)
+![](https://github.com/rogerta97/Project2_Zelda/blob/master/Wiki%20Images/Main%20Menu.png?raw=true)
 As soon as the players start the game this will be the first screen they will see. The menu is simple and fast to navigate, is designed to be navigated with a controller. From the main menu the player is able to begin playing, access the options, or just quit the game. There is also the possibility of accessing the credits. In the options menu the players will be able to customize sound settings. Before starting the game, this menu is controlled by the player with controller 1.
 
 ![](http://imgur.com/mz7uQG7.png)
 When the player with controller 1 presses Start Game, this menu will open. This menu is split into 4 different viewports, so that every player can recognize their screen. Here each player will be able to select their team by pressing either LB or RB. Once everyone has selected a team, the player with controller 1 will be able to start the character selection screen.
 
-![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Character Selection.png)
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Character%20Selection.png?raw=true)
 On the character selection screen, every player will be able to select a character. On this screen, players can look at character skills and stats pressing Y before selecting it. To confirm a character, the players will just have to press start. Once everyone has confirmed their selection the game will start.
 
-![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Ingame UI.png)
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Ingame%20UI.png?raw=true)
 This is how the UI looks like in the game. The UI has been designed so that it shows the necessary information without obstructing the space needed to play, which is not much because the screen is split in 4.
 At the top left corner are the number of rupees the player owns.
 In the middle of the screen there's the progress bar, which shows in a clear and visual way the position of Zelda, for example, if Zelda is closer to Red Team base, Zelda´s icon on the bar will be closer to the right.
@@ -101,11 +101,11 @@ On the top right corner, there's an icon representing the mini map, when the pla
 On the bottom right corner, there are the buffs icons. This icons represent the active buffs the player has and its percentage. 
 Finally, on the middle left and middle right of the screen, there are the skills icons. Its position represents the position of the buttons of the controller, this makes it easier for the player to associate the icons on the screen with the controller.
 
-![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Mini Map.png)
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Mini%20Map.png?raw=true)
 Once the player has pressed Y while in-game, this is the mini map that will show up. On the mini map, players can see their stats and the map. This menu is not completely opaque, so the player can still play while the map is open.
 
 **Map**
-![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Map Scheme.png)
+![](https://raw.githubusercontent.com/rogerta97/Project2_Zelda/master/Wiki%20Images/Map%20Scheme.png?raw=true)
 
 Zelda Legends map has been designed to offer a fair experience for both teams. Its elements are:
 
