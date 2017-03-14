@@ -21,11 +21,11 @@ In Zelda Legends, the players will have to convince Zelda to join their side, in
 * **Rupees:** Rupees is the currency in the game. Each player will have an individual number of rupees. Rupees can be used to buy items in the shop, this items will increase the player stats. There are various ways to obtain them, the easiest way is to kill enemy minions. Killing monster camps will also reward the players with rupees. 
 
 * **Stats:** Each player will be able to choose between 3 different characters. The characters have been balanced so that they have advantages and disadvantages, all of them can win on their own, but they are better combined with one of the other 2 characters. Each character has 3 different stats:
- * HP(Health Points): Each character will start with a different number of HP. Once a player’s HP reaches 0 the player will die.
+  * HP(Health Points): Each character will start with a different number of HP. Once a player’s HP reaches 0 the player will die.
 
- * Power: Each character will start with a different number of power. Power affects the effect of skills.
+  * Power: Each character will start with a different number of power. Power affects the effect of skills.
 
- * SPD(Speed): Each character will start with the same amount of SPD. Speed increases the velocity of the character.
+  * SPD(Speed): Each character will start with the same amount of SPD. Speed increases the velocity of the character.
 
 **Characters:** 
 
