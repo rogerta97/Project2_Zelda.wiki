@@ -46,6 +46,11 @@ February 28 Meeting:
 - Map design decided.
 - Menus design concept done.
 
+March 15 Meeting:
+- Revision on v0.3
+- Assign v0.4 task to each team member
+- Revision on the plan for the vertical slice deliver
+
 ## Sprint Reviews
 
 * [0.1 2D Engine](https://docs.google.com/presentation/d/1Pkfs3qsqCeFUmmcLMwnzSzaKuvszPiuOKZcQ_bCUvCA/edit?usp=sharing)
