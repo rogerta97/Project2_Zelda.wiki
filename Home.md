@@ -13,7 +13,7 @@ While playing, different monsters form the original game will challenge players 
 5. [Art Bible](Art Bible)
 6. [Tech Document​](Tech Document​)
 7. [QA Plan](QA Plan)
-8. [Production Plan](ProductionPlan)
+8. [Production Plan](Production_Plan)
 
 ***
 
