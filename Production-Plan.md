@@ -48,14 +48,20 @@ February 28 Meeting:
 
 March 15 Meeting:
 - Revision on v0.3
-- Assign v0.4 task to each team member
+- Assign v0.4 tasks to each team member
 - Revision on the plan for the vertical slice deliver
+
+March 22 Meeting:
+- Decide shop final art and style
+- Assign v0.5 tasks to each team member
+- Sprint Review 4
 
 ## Sprint Reviews
 
 * [0.1 2D Engine](https://docs.google.com/presentation/d/1Pkfs3qsqCeFUmmcLMwnzSzaKuvszPiuOKZcQ_bCUvCA/edit?usp=sharing)
 * [0.2 Prototype](https://docs.google.com/presentation/d/1DYSL4vRqLlgafyfwACymSx5iNxYbYTBK0K3MhUru5FQ/edit?usp=sharing)
 * [0.3 UI Elements](https://docs.google.com/presentation/d/1Dj2RKHLRLMYlYdPSO7JOOlTcp3Nj-hGDP6JIW5vdKVQ/edit?usp=sharing)
+* [0.4 Horizontal Slice](https://docs.google.com/presentation/d/1gpZU7DOklRYepmDFQGfbMozahzVYqM3KlcArIIGlAbE/edit?usp=sharing)
 
 
 [Back to Home](Home)
