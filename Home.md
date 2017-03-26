@@ -5,6 +5,7 @@ Players can choose between relevant characters of The Legend of Zelda saga and f
 While playing, different monsters form the original game will challenge players and reward them with rupees. Using the rupees players can buy items to improve themselfs. Also quests will challenge players to get improvements.
 
 ### Index
+
 1. [General Analysis](General Analysis)
 2. [Game Design Document (GDD)](Game Design Document)
 3. [UI Document](UI)
