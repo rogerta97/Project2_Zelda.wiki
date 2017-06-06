@@ -6,14 +6,14 @@ While playing, different monsters form the original game will challenge players 
 
 ### Index
 
-1. [General Analysis](General Analysis)
-2. [Game Design Document (GDD)](Game Design Document)
+1. [General Analysis](GeneralAnalysis)
+2. [Game Design Document (GDD)](GameDesignDocument)
 3. [UI Document](UI)
-4. [Audio Bible](Audio Bible)
-5. [Art Bible](Art Bible)
-6. [Tech Document​](Tech Document​)
-7. [QA Plan](QA Plan)
-8. [Production Plan](Production_Plan)
+4. [Audio Bible](AudioBible)
+5. [Art Bible](ArtBible)
+6. [Tech Document​](TechDocument​)
+7. [QA Plan](QAPlan)
+8. [Production Plan](ProductionPlan)
 
 ***
 
