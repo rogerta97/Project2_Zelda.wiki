@@ -56,6 +56,35 @@ March 22 Meeting:
 - Assign v0.5 tasks to each team member
 - Sprint Review 4
 
+April 5 Meeting:
+- Revision of Vertical Slice delivery
+
+April 12 Meeting:
+- UI Revision
+- Vertical Slice delivery feedback 
+
+April 19 Meeting
+- Check Navi design and start implementation
+
+April 26 Metting
+- Check Ganon design and start impelentation
+
+May 3 Meeting
+- Prepare Alpha delivery planing
+
+May 10 Meeting
+- Check Alpha features.
+
+May 17 Meeting
+- Discuse Alpha delivery feedback
+
+May 24 Meeting:
+- Check art to improve
+- Check open bugs and start fixing them
+
+May 31 Meeting:
+- Prepare Gold delivery
+
 ## Sprint Reviews
 
 * [0.1 2D Engine](https://docs.google.com/presentation/d/1Pkfs3qsqCeFUmmcLMwnzSzaKuvszPiuOKZcQ_bCUvCA/edit?usp=sharing)
