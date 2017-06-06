@@ -62,6 +62,12 @@ March 22 Meeting:
 * [0.2 Prototype](https://docs.google.com/presentation/d/1DYSL4vRqLlgafyfwACymSx5iNxYbYTBK0K3MhUru5FQ/edit?usp=sharing)
 * [0.3 UI Elements](https://docs.google.com/presentation/d/1Dj2RKHLRLMYlYdPSO7JOOlTcp3Nj-hGDP6JIW5vdKVQ/edit?usp=sharing)
 * [0.4 Horizontal Slice](https://docs.google.com/presentation/d/1gpZU7DOklRYepmDFQGfbMozahzVYqM3KlcArIIGlAbE/edit?usp=sharing)
+* [0.5 Horizontal Slice](https://docs.google.com/presentation/d/1dVWebw2jVZtiwzkOSGyTrTpx-z2q-8LJYS40Iqel_IE/edit?usp=sharing)
+* [0.6 Quests](https://docs.google.com/presentation/d/103ngvOPvuUhKoLMV6zGNNueRYO1Vef9-S8Pi8a9btJM/edit?usp=sharing)
+* [0.7 Diversity](https://docs.google.com/presentation/d/1mj1NfTmnryD9eQovOB9AEjYz_XPappLdYJBvgofsjk8/edit?usp=sharing)
+* [0.8](https://docs.google.com/presentation/d/1gpZU7DOklRYepmDFQGfbMozahzVYqM3KlcArIIGlAbE/edit?usp=sharing)
+* [0.9 Alpha](https://docs.google.com/presentation/d/1lNEiDunyCiNID83uhJKhZMsHBTxeCgEyPLjzbNLyvHo/edit?usp=sharing)
+* [1.0 Gold](https://docs.google.com/presentation/d/1b3nXRtTX6V5Gs-1I6gZr7msiMa9TogvUZ07tMkRhRJk/edit?usp=sharing)
 
 
 [Back to Home](Home)
